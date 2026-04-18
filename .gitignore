@@ -1,0 +1,72 @@
+## Build outputs
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.dll
+*.exe
+*.pdb
+*.cache
+*.ilk
+*.meta
+*.obj
+*.iobj
+*.ipdb
+
+## Visual Studio / VS Code / Rider
+.vs/
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+*.rsuser
+.idea/
+*.DotSettings.user
+_ReSharper*/
+*.ReSharper*
+
+## NuGet
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## Test results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.trx
+*.coverage
+*.coveragexml
+
+## ASP.NET / tooling
+*.pubxml
+*.publishproj
+PublishProfiles/
+**/Properties/PublishProfiles/*
+*.dbmdl
+*.jfm
+**/GeneratedMSBuildEditorConfig.editorconfig
+**/ApiEndpoints.json
+**/EndpointInfo/
+
+## Local / secrets (do not commit machine-specific or secret values)
+**/appsettings.Development.json
+**/appsettings.*.local.json
+**/secrets.json
+*.pfx
+*.key
+
+## OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+## Others
+*.log
+*.tmp
+*.temp
+*.swp
+*~
